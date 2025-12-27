@@ -1,0 +1,36 @@
+body{
+    background-color: 
+    #d85050;
+    margin-left: 42%;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(6, 243, 255);
+    margin: 10px;
+    transition: 3s;
+}
+
+#box1:hover{
+    transition: linear;
+    width: 250px;
+    transition: 3s;
+}
+
+#box2:hover {
+    transition: width 2s,height 4s;
+    height: 250px;
+    width: 250px;
+}
+
+#box3:hover{
+    transition: linear;
+    width: 250px;
+    transition: 1s;
+}
+
+a{
+    font-size: 20px;
+    margin-left: 70px;
+}
